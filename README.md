@@ -1,4 +1,4 @@
-# Deep conditional diffusion for denoising gravitational-wave signals
+# Deep conditional diffusion for reconstruction of noisy time-domain signals for binary black holes
 
 A conditional denoising-diffusion framework that reconstructs binary black-hole (BBH) gravitational-wave signals **directly in the strain domain**. Companion code to the paper by **Charles A. Smith** and **Ippocratis D. Saltas**.
 
