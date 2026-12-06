@@ -17,7 +17,7 @@ A conditional denoising-diffusion framework that reconstructs binary black-hole 
 Measurement-seeded diffusion denoising is best thought of as a fast, light-weight pre-processing stage that sits upstream of existing gravitational-wave pipelines. In particular, as a glitch-mitigation step where matched filtering is contaminated by non-Gaussian transients, as a template-free reference for residual searches for departures from general relativity, as a sanity check on matched-filter templates, and as a cleaned input for downstream Bayesian samplers. It is complementary — rather than competitive — to direct neural posterior-estimation tools.
 
 <p align="center">
-  <img src="Figure_Pipeline.png"
+  <img src="/assets/Figure_Pipeline.png"
        width="1000"
        alt="Conditional diffusion pipeline for gravitational-waveform reconstruction">
 </p>
@@ -31,7 +31,7 @@ Examples from the baseline model across different binary masses and mass ratios 
 ### SNR 12.5 ± 0.5
 
 <p align="center">
-  <img src="Reconstruction_SNR_12p5.png"
+  <img src="/assets/Reconstruction_SNR_12p5.png"
        width="1000"
        alt="Baseline gravitational-waveform reconstructions at SNR 12.5">
 </p>
@@ -39,7 +39,7 @@ Examples from the baseline model across different binary masses and mass ratios 
 ### SNR 25.0 ± 0.5
 
 <p align="center">
-  <img src="Reconstruction_SNR_25.png"
+  <img src="/assets/Reconstruction_SNR_25.png"
        width="1000"
        alt="Baseline gravitational-waveform reconstructions at SNR 25">
 </p>
